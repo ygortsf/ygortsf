@@ -8,7 +8,7 @@ Sou graduando em **Sistemas para Internet** e estou em busca de elevar meu perfi
 
 * 🎓 **Formação:** Cursando SIN na Universidade Católica de Pernambuco (2024-2026).
 * 💼 **Gestão de Projetos:** Vivência prática no **âmbito profissional**, atuando na idealização, documentação (Figma) e gestão via Scrum/Kanban.
-* 🌎 **Idiomas:** Inglês nível **B1 (Intermediário)**.
+* 🌎 **Idiomas:** Inglês nível **B1 (Intermediário)**. Certificado pela EF Education.
 
 ---
   
