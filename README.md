@@ -2,11 +2,11 @@
 
 
 ### 🚀 Sobre Mim
-Sou graduando em **Sistemas para Internet** e estou em busca de elevar meu perfil profissional de desenvolvedor com foco no Back-end. Atualmente, atuo como **Desenvolvedor de Software na G4F - Soluções Corporativas**, também estou elaborando e desenvolvendo projetos, além de expêriencias acadêmicas que constroem uma visão ampla e sólida sobre qualidade e gestão de produtos.
+Sou graduado em **Sistemas para Internet** e estou em busca de elevar meu perfil profissional de desenvolvedor com foco no Back-end. Atualmente, atuo como **Desenvolvedor de Software na G4F - Soluções Corporativas**, também estou elaborando e desenvolvendo projetos, além de expêriencias acadêmicas que constroem uma visão ampla e sólida sobre qualidade e gestão de produtos.
 
 ---
 
-* 🎓 **Formação:** Cursando SIN na Universidade Católica de Pernambuco (2024-2026).
+* 🎓 **Formação:** Formado em **Sistemas Para Internet**pela Universidade Católica de Pernambuco (2024-2026).
 * 💼 **Gestão de Projetos:** Vivência prática no **âmbito profissional**, atuando na idealização, documentação (Figma) e gestão via Scrum/Kanban.
 * 🌎 **Idiomas:** Inglês nível **B1 (Intermediário)**. Certificado pela EF Education.
 
